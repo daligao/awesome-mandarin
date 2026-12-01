@@ -98,6 +98,7 @@
 
 - [HelloChinese](https://www.hellochinese.cc) — Best Duolingo-style app built specifically for Chinese learners.
 - [Pleco](https://www.pleco.com) — Essential Chinese dictionary. Free base version is excellent.
+- [HanziSkills](https://hanziskills.com) — Free multilingual character dictionary with stroke order, audio, handwriting worksheets and HSK word lists.
 - [Anki](https://apps.ankiweb.net) — Best long-term vocabulary system. Free on desktop.
 - [Duolingo](https://www.duolingo.com) — Good for absolute beginners only.
 
