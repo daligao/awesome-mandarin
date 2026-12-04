@@ -36,6 +36,7 @@
 - [Chinese Learning Hub](https://daligao.github.io/learn-chinese-free/) — All tools in one page with comparison table. · [GitHub](https://github.com/daligao/learn-chinese-free)
 - [Pleco Dictionary](https://www.pleco.com) — Gold standard Chinese dictionary. Free web version + excellent mobile app.
 - [MDBG Dictionary](https://www.mdbg.net/chinese/dictionary) — Web Chinese-English dictionary with character decomposition and stroke order.
+- [ChineseKit](https://chinesekit.net/) — Free web Chinese-English dictionary with animated stroke order, radical breakdowns, writing grid, and HSK 1–9 word lists. No login.
 
 ---
 
