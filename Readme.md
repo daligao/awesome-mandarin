@@ -100,6 +100,7 @@
 - [Pleco](https://www.pleco.com) — Essential Chinese dictionary. Free base version is excellent.
 - [Anki](https://apps.ankiweb.net) — Best long-term vocabulary system. Free on desktop.
 - [Duolingo](https://www.duolingo.com) — Good for absolute beginners only.
+- [LiveBridge](https://play.google.com/store/apps/details?id=local.livebridge.free) — Read recognized Mandarin alongside translated captions over videos and live streams in supported Android apps (Android 11+, internet required; freemium).
 
 ---
 
