@@ -82,6 +82,7 @@
 - [Chinese Writing Toolkit](https://ordinarymantrying.com/tools/chinese-writing-toolkit.html) — 11 types of Chinese writing with templates. Free, no login.
 - [Skritter](https://skritter.com) — Character writing practice with stroke-order feedback.
 - [Arch Chinese](https://www.archchinese.com/chinese_english_dictionary.html) — Stroke order animations for any character.
+- [Shufa](https://app.shufa.study/) — Free Chinese handwriting practice with HSK and TOCFL vocabulary by level. Follow stroke hints, then write each character from memory. Supports Simplified and Traditional Chinese. No account required.
 
 ---
 
