@@ -74,6 +74,7 @@
 - [Everyday Chinese](https://www.youtube.com/@EverydayChinese) — Practical vocabulary for daily life.
 - [Slow Chinese 慢速中文](https://www.slow-chinese.com) — Podcast in slow, clear Mandarin with transcripts.
 - [ChinesePod](https://chinesepod.com) — Long-running Chinese podcast. Free episodes available.
+- [ShadowSub](https://shadowsub.com/shadowing/chinese) — Paste any Chinese YouTube video or podcast: each line pauses for shadowing or dictation, with pinyin, dual subtitles and Anki export. Free in the browser, no login; optional paid Pass.
 
 ---
 
