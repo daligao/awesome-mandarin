@@ -46,6 +46,7 @@
 - [HSK 3.0 Anki Decks](https://github.com/krmanik/HSK-3.0) — Complete HSK 3.0 word lists in Anki format.
 - [Anki Xiehanzi](https://github.com/krmanik/Anki-xiehanzi) — Character writing practice in Anki with stroke animations.
 - [Complete HSK Vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) — HSK vocabulary database in multiple formats (JSON, CSV).
+- [HSK 3.0 Wordlist & Diff](https://github.com/fxbin/hsk-3.0-wordlist) — 10,896 words, 3,088 characters, and HSK 2.0 → 3.0 diff tables in CSV/JSON.
 - [HSK Academy](https://www.hskacademy.com) — Practice HSK vocabulary with quizzes, organized by level.
 
 ---
@@ -82,6 +83,7 @@
 - [Chinese Writing Toolkit](https://ordinarymantrying.com/tools/chinese-writing-toolkit.html) — 11 types of Chinese writing with templates. Free, no login.
 - [Skritter](https://skritter.com) — Character writing practice with stroke-order feedback.
 - [Arch Chinese](https://www.archchinese.com/chinese_english_dictionary.html) — Stroke order animations for any character.
+- [HanziDock](https://hanzidock.com) — Free stroke-order tracing, 214 Kangxi radicals, printable A4/Letter Tianzige worksheets, and HSK 2.0 → 3.0 diff.
 
 ---
 
