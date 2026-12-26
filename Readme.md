@@ -82,6 +82,7 @@
 - [Chinese Writing Toolkit](https://ordinarymantrying.com/tools/chinese-writing-toolkit.html) — 11 types of Chinese writing with templates. Free, no login.
 - [Skritter](https://skritter.com) — Character writing practice with stroke-order feedback.
 - [Arch Chinese](https://www.archchinese.com/chinese_english_dictionary.html) — Stroke order animations for any character.
+- [HanziSheet](https://hanzisheet.com) — Free browser-based Chinese character writing worksheet generator with Tianzige/Mizige grids, stroke order, and HSK batch PDF export. No login.
 
 ---
 
