@@ -36,6 +36,7 @@
 - [Chinese Learning Hub](https://daligao.github.io/learn-chinese-free/) — All tools in one page with comparison table. · [GitHub](https://github.com/daligao/learn-chinese-free)
 - [Pleco Dictionary](https://www.pleco.com) — Gold standard Chinese dictionary. Free web version + excellent mobile app.
 - [MDBG Dictionary](https://www.mdbg.net/chinese/dictionary) — Web Chinese-English dictionary with character decomposition and stroke order.
+- [HSKBase](https://hskbase.com/tests/sample-papers/) — 11 free HSK 3.0 written & speaking samples and 6 free HSK 2.0 practice papers with original exam audio, plus 9 free no-login browser study tools (text HSK level checker, HSK 2.0 vs 3.0 vocabulary comparator, Anki word extractor, stroke-order practice for 9,500+ chars). Freemium (optional Pro plans for extra mock papers & PDFs).
 
 ---
 
