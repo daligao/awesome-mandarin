@@ -82,6 +82,7 @@
 - [Chinese Writing Toolkit](https://ordinarymantrying.com/tools/chinese-writing-toolkit.html) — 11 types of Chinese writing with templates. Free, no login.
 - [Skritter](https://skritter.com) — Character writing practice with stroke-order feedback.
 - [Arch Chinese](https://www.archchinese.com/chinese_english_dictionary.html) — Stroke order animations for any character.
+- [HanziMate](https://hanzimate.com/similar-characters) — Visual studio comparing 216 look-alike Chinese character groups (未/末, 土/士, 己/已/巳) with red-highlighted differing strokes, animated stroke order, phonetic family trees, and a free printable PDF. Core tools and comparisons need no login.
 
 ---
 
